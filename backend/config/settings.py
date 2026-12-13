@@ -23,6 +23,7 @@ INSTALLED_APPS = [
     # Local apps
     "accounts",
     "events",
+    "bookings",
 ]
 
 MIDDLEWARE = [
