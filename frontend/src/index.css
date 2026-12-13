@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Design tokens: ink, cool paper, one ultramarine brand colour. */
+@theme {
+  --color-ink: #14162b;
+  --color-paper: #f2f4fa;
+  --color-brand: #3b3bf0;
+  --color-brand-deep: #2828c4;
+  --color-line: #d9ddec;
+  --color-muted: #565a76;
+  --color-danger: #b4233f;
+  --color-signal: #ff5c7a;
+  --color-mint: #17a673;
+  --color-mint-deep: #0c7a54;
+
+  --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-paper);
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Clear keyboard focus everywhere. */
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+input:focus-visible {
+  outline-offset: 0;
+}
