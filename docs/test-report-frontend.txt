@@ -1,0 +1,242 @@
+Frontend test report (Vitest + React Testing Library)
+Generated: 2026-12-12 19:42 UTC   Node v22.23.5
+Command:   cd frontend && npm run coverage
+
+
+ RUN  v5.1.2 /home/claude/event-ticket-booking/frontend
+      Coverage enabled with v8
+
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > opens as an empty Add event form 85ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > offers the four categories 42ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > asks for the required fields before calling the API 74ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > rejects a negative price and a fractional seat count 357ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > creates the event 292ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > shows a duplicate event code error next to the code field 254ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > shows a general message for non-field errors 212ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (create) > closes with Cancel 23ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (edit) > is prefilled with the event's details 26ms
+ ✓ src/components/EventFormDialog.test.jsx > EventFormDialog (edit) > saves changes with PUT 67ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > shows all the fields 97ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > requires every field before calling the API 50ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > catches mismatched passwords before calling the API 293ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > creates the account and sends the user to sign in 322ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > shows server validation errors next to the right fields 221ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > shows a general message when the server cannot be reached 265ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > lists events with their key details 121ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > shows an empty state with an Add event button 8ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > explains a connection problem and retries 39ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > adds an event and refreshes the list 274ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > edits an event 63ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > adds seats to an event 72ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > deletes an event after confirmation 41ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > does not delete when the admin keeps the event 28ms
+ ✓ src/pages/AdminEventsPage.test.jsx > AdminEventsPage > explains why an event with bookings cannot be deleted 61ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > loads and shows the upcoming events 114ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > disables Book for the sold-out event only 29ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > searches by name using the search endpoint 98ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > filters by category 35ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > describes a filtered result as events found 67ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > explains when there are no events at all 10ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > offers a way back when a search finds nothing 87ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > shows server validation problems from the search 100ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > explains a connection problem and lets the user retry 29ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > books tickets and refreshes the list afterwards 111ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > closing the dialog without booking does not reload 49ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > opens as a dialog for one ticket with the total price 117ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > adds and removes tickets with the stepper and updates the total 54ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > cannot go below one ticket 14ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > cannot go above the seats available 34ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > rejects 0 tickets and blocks booking 32ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > rejects 6 tickets and blocks booking 38ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > rejects 2.5 tickets and blocks booking 37ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > rejects -1 tickets and blocks booking 30ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > rejects an empty quantity 11ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > books the tickets and shows a confirmation 72ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > shows the server's message when booking fails 24ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > asks the page to refresh its list after a failed booking is dismissed 47ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > shows progress and blocks double submission 33ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > closes with Escape without refreshing 7ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > closes with the Cancel button 17ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > closes when the backdrop is clicked 13ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > moves focus into the dialog when it opens 5ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > keeps Tab focus inside the dialog 31ms
+ ✓ src/components/BookingDialog.test.jsx > BookingDialog > locks page scrolling while open and gives focus back to the opener on close 9ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > searches by event name 156ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > searches when Enter is pressed in the name box 36ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > applies a category straight away 24ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > clicking the active category again removes it 37ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > offers an All option that clears the category 35ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > keeps the typed name when a category is picked 57ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > hides the extra filters until asked 27ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > sends venue, dates and prices 211ms
+ ✓ src/components/SearchFilters.test.jsx > SearchFilters > shows Clear filters only when something is set, and resets everything 42ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > shows username and password fields and a sign in button 103ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > links to the registration page 38ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > asks for both fields before calling the API 38ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > signs in and goes to the events page 167ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > shows the server's message when the credentials are wrong 98ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > disables the button while signing in 103ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > returns the user to the page they were trying to open 99ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > shows the event and current seats 68ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > previews the new total as the admin types 44ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > rejects "" without calling the API 56ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > rejects "0" without calling the API 32ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > rejects "-5" without calling the API 42ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > rejects "2.5" without calling the API 45ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > adds the seats and reports the updated event 39ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > shows the server's message when it fails 50ms
+ ✓ src/components/AddSeatsDialog.test.jsx > AddSeatsDialog > closes with Cancel 15ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > lists the user's bookings 117ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > uses the singular for one booking 17ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > invites the user to browse events when there are no bookings 9ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > explains a connection problem and retries 42ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > cancels a booking after confirmation 63ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > keeps the booking when the user changes their mind 63ms
+ ✓ src/pages/MyBookingsPage.test.jsx > MyBookingsPage > shows why a cancellation was refused and leaves the booking alone 58ms
+ ✓ src/App.test.jsx > App routing > redirects visitors from the home page to sign in 95ms
+ ✓ src/App.test.jsx > App routing > shows the events page to signed-in users 17ms
+ ✓ src/App.test.jsx > App routing > sends signed-in users away from the login page 11ms
+ ✓ src/App.test.jsx > App routing > renders the registration page 9ms
+ ✓ src/App.test.jsx > App routing > renders a not-found page for unknown addresses 7ms
+ ✓ src/App.test.jsx > App routing > shows the My bookings page 19ms
+ ✓ src/App.test.jsx > App routing > keeps regular users out of the admin area 11ms
+ ✓ src/App.test.jsx > App routing > lets admins open the admin area 9ms
+ ✓ src/components/ConfirmDialog.test.jsx > ConfirmDialog > shows the question and both choices 110ms
+ ✓ src/components/ConfirmDialog.test.jsx > ConfirmDialog > starts with focus on the safe choice 6ms
+ ✓ src/components/ConfirmDialog.test.jsx > ConfirmDialog > confirms and cancels 43ms
+ ✓ src/components/ConfirmDialog.test.jsx > ConfirmDialog > closes with Escape 8ms
+ ✓ src/components/ConfirmDialog.test.jsx > ConfirmDialog > shows progress and disables the buttons while busy 5ms
+ ✓ src/components/ConfirmDialog.test.jsx > ConfirmDialog > shows an error message 11ms
+ ✓ src/components/EventCard.test.jsx > EventCard > shows the event details 102ms
+ ✓ src/components/EventCard.test.jsx > EventCard > lets the user book an available event 33ms
+ ✓ src/components/EventCard.test.jsx > EventCard > warns when seats are running out but still allows booking 6ms
+ ✓ src/components/EventCard.test.jsx > EventCard > disables booking when sold out 21ms
+ ✓ src/components/EventCard.test.jsx > EventCard > disables booking once the event has started 4ms
+ ✓ src/components/EventCard.test.jsx > EventCard > disables booking when the start time has passed since loading 4ms
+ ✓ src/components/BookingCard.test.jsx > BookingCard > shows the booking details 113ms
+ ✓ src/components/BookingCard.test.jsx > BookingCard > uses the singular for one ticket 5ms
+ ✓ src/components/BookingCard.test.jsx > BookingCard > offers Cancel for a cancellable booking 34ms
+ ✓ src/components/BookingCard.test.jsx > BookingCard > hides Cancel and says why once the event has started 5ms
+ ✓ src/components/BookingCard.test.jsx > BookingCard > marks cancelled bookings and has no Cancel button 6ms
+ ✓ src/components/Modal.test.jsx > Modal > is an accessible modal dialog named by its heading 80ms
+ ✓ src/components/Modal.test.jsx > Modal > focuses the element marked data-autofocus 7ms
+ ✓ src/components/Modal.test.jsx > Modal > closes on Escape and on backdrop click, but not on clicks inside 42ms
+ ✓ src/components/Modal.test.jsx > Modal > wraps Tab and Shift+Tab inside the dialog 25ms
+ ✓ src/components/Modal.test.jsx > Modal > locks scrolling while open and restores focus on unmount 6ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > starts anonymous when nothing is stored 22ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > restores a saved session on load 3ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > ignores a corrupted saved session 2ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > login stores the token and exposes the user 62ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > a failed login leaves the user anonymous 12ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > register calls the API without logging the user in 13ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > logout clears the session 11ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > logs the user out when the API reports an expired session 3ms
+ ✓ src/context/AuthContext.test.jsx > AuthProvider > useAuth throws when used outside the provider 6ms
+ ✓ src/components/Layout.test.jsx > Layout > shows sign in and sign up links to visitors 89ms
+ ✓ src/components/Layout.test.jsx > Layout > shows the user's name and navigation once signed in 11ms
+ ✓ src/components/Layout.test.jsx > Layout > shows admin navigation to admins 8ms
+ ✓ src/components/Layout.test.jsx > Layout > signs the user out 38ms
+ ✓ src/pages/NotFoundPage.test.jsx > NotFoundPage > explains the page is missing and links home 81ms
+ ✓ src/components/ProtectedRoute.test.jsx > ProtectedRoute > sends anonymous visitors to the login page 26ms
+ ✓ src/components/ProtectedRoute.test.jsx > ProtectedRoute > shows the page to a logged-in user 2ms
+ ✓ src/components/ProtectedRoute.test.jsx > ProtectedRoute > keeps regular users out of admin-only pages 2ms
+ ✓ src/components/ProtectedRoute.test.jsx > ProtectedRoute > lets admins into admin-only pages 2ms
+ ✓ src/api/client.test.js > apiRequest > sends JSON and parses the response 22ms
+ ✓ src/api/client.test.js > apiRequest > adds the bearer token when the user is logged in 1ms
+ ✓ src/api/client.test.js > apiRequest > sends no Authorization header when logged out 1ms
+ ✓ src/api/client.test.js > apiRequest > returns null for an empty 204 response 0ms
+ ✓ src/api/client.test.js > apiRequest > throws an ApiError carrying the status and server data 5ms
+ ✓ src/api/client.test.js > apiRequest > clears the stored session and notifies the app on 401 for a logged-in user 2ms
+ ✓ src/api/client.test.js > apiRequest > does not announce an expired session when a logged-out login attempt fails 1ms
+ ✓ src/api/client.test.js > apiRequest > still throws an ApiError when an error response is not JSON 1ms
+ ✓ src/api/client.test.js > apiRequest > throws a friendly ApiError when the server cannot be reached 1ms
+ ✓ src/api/client.test.js > error helpers > fieldErrors turns DRF arrays into one string per field 0ms
+ ✓ src/api/client.test.js > error helpers > fieldErrors is empty for non-field errors 0ms
+ ✓ src/api/client.test.js > error helpers > errorMessage prefers the server's detail text 0ms
+ ✓ src/api/client.test.js > error helpers > errorMessage joins field errors when there is no detail 0ms
+ ✓ src/api/client.test.js > error helpers > errorMessage falls back to a generic message 0ms
+ ✓ src/api/bookings.test.js > bookings api > loads the logged-in user's bookings 16ms
+ ✓ src/api/bookings.test.js > bookings api > cancels a booking 1ms
+ ✓ src/api/events.test.js > fetchEvents > uses the plain list endpoint when there are no filters 3ms
+ ✓ src/api/events.test.js > fetchEvents > uses the search endpoint with the given filters 2ms
+ ✓ src/api/events.test.js > fetchEvents > ignores blank filters 1ms
+ ✓ src/api/events.test.js > fetchEvents > encodes special characters 0ms
+ ✓ src/api/events.test.js > fetchEvents > returns the list from the server 1ms
+ ✓ src/api/events.test.js > bookTickets > posts the ticket count to the event's book endpoint 1ms
+ ✓ src/api/events.test.js > admin event calls > creates an event 0ms
+ ✓ src/api/events.test.js > admin event calls > updates an event with PUT 0ms
+ ✓ src/api/events.test.js > admin event calls > deletes an event 0ms
+ ✓ src/api/events.test.js > admin event calls > adds seats 0ms
+ ✓ src/utils/events.test.js > availability > is open with plenty of seats 2ms
+ ✓ src/utils/events.test.js > availability > warns when only a few seats remain 0ms
+ ✓ src/utils/events.test.js > availability > uses the singular for the last seat 0ms
+ ✓ src/utils/events.test.js > availability > is sold out at zero seats 0ms
+ ✓ src/utils/events.test.js > availability > is started when the server says so 0ms
+ ✓ src/utils/events.test.js > availability > is started when the start time passed since the page loaded 0ms
+ ✓ src/utils/events.test.js > availability > treats a started sold-out event as started 0ms
+ ✓ src/utils/events.test.js > categories > lists the four categories in the brief 0ms
+ ✓ src/utils/events.test.js > categories > looks up a label and colour 0ms
+ ✓ src/utils/events.test.js > categories > falls back for unknown categories 0ms
+ ✓ src/utils/format.test.js > formatPrice > formats whole rupee amounts without decimals 2ms
+ ✓ src/utils/format.test.js > formatPrice > keeps two decimals when there are paise 0ms
+ ✓ src/utils/format.test.js > formatPrice > uses Indian digit grouping 0ms
+ ✓ src/utils/format.test.js > formatPrice > handles zero 0ms
+ ✓ src/utils/format.test.js > formatEventDate > shows weekday, day, month and a 12-hour time 0ms
+ ✓ src/utils/format.test.js > formatBookedAt > includes the year so old bookings are unambiguous 0ms
+ ✓ src/utils/datetime.test.js > datetime-local helpers > formats an ISO time for a datetime-local input 2ms
+ ✓ src/utils/datetime.test.js > datetime-local helpers > round-trips back to the same instant 0ms
+ ✓ src/utils/datetime.test.js > datetime-local helpers > treats the typed value as the viewer's local time 0ms
+ ✓ src/utils/datetime.test.js > datetime-local helpers > returns an empty string for empty input 0ms
+
+ Test Files  24 passed (24)
+      Tests  181 passed (181)
+   Start at  19:42:25
+   Duration  31.36s (environment 45%, tests 30%, setup 14%, import 6%, worker 5%, transform 1%)
+
+Environment  jsdom was created 24 times · 12.18s total, 45% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   98.62 |    95.18 |   98.62 |   99.77 |                   
+ src               |     100 |      100 |     100 |     100 |                   
+  App.jsx          |     100 |      100 |     100 |     100 |                   
+ src/api           |     100 |    97.87 |     100 |     100 |                   
+  auth.js          |     100 |      100 |     100 |     100 |                   
+  bookings.js      |     100 |      100 |     100 |     100 |                   
+  client.js        |     100 |    97.29 |     100 |     100 | 69                
+  events.js        |     100 |      100 |     100 |     100 |                   
+  session.js       |     100 |      100 |     100 |     100 |                   
+ src/components    |   98.46 |    95.74 |   96.42 |   99.42 |                   
+  ...atsDialog.jsx |     100 |      100 |     100 |     100 |                   
+  AuthShell.jsx    |     100 |      100 |     100 |     100 |                   
+  BookingCard.jsx  |     100 |      100 |     100 |     100 |                   
+  ...ingDialog.jsx |   94.44 |     92.3 |    90.9 |   96.96 | 72                
+  ...irmDialog.jsx |     100 |    88.88 |      50 |     100 | 18                
+  EventCard.jsx    |     100 |      100 |     100 |     100 |                   
+  ...ormDialog.jsx |     100 |    97.29 |     100 |     100 | 108               
+  FormField.jsx    |     100 |      100 |     100 |     100 |                   
+  Layout.jsx       |     100 |      100 |     100 |     100 |                   
+  Modal.jsx        |   96.77 |    83.33 |     100 |     100 | 20,27,33          
+  ...ctedRoute.jsx |     100 |      100 |     100 |     100 |                   
+  ...chFilters.jsx |     100 |      100 |     100 |     100 |                   
+  Ticket.jsx       |     100 |      100 |     100 |     100 |                   
+  TicketStub.jsx   |     100 |      100 |     100 |     100 |                   
+  ui.js            |     100 |      100 |     100 |     100 |                   
+ src/context       |     100 |      100 |     100 |     100 |                   
+  AuthContext.jsx  |     100 |      100 |     100 |     100 |                   
+ src/pages         |   97.82 |     92.8 |     100 |     100 |                   
+  ...ventsPage.jsx |   97.82 |    89.18 |     100 |     100 | 33,72,129,171     
+  EventsPage.jsx   |   96.87 |    97.22 |     100 |     100 | 27                
+  LoginPage.jsx    |     100 |    93.75 |     100 |     100 | 54                
+  ...kingsPage.jsx |   97.43 |    90.62 |     100 |     100 | 28,50,111         
+  NotFoundPage.jsx |     100 |      100 |     100 |     100 |                   
+  RegisterPage.jsx |   97.36 |    94.44 |     100 |     100 | 18                
+ src/utils         |     100 |      100 |     100 |     100 |                   
+  datetime.js      |     100 |      100 |     100 |     100 |                   
+  events.js        |     100 |      100 |     100 |     100 |                   
+  format.js        |     100 |      100 |     100 |     100 |                   
+-------------------|---------|----------|---------|---------|-------------------
